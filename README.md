@@ -3,7 +3,7 @@
 App chạy trên Windows: chuẩn hóa văn bản Word (.docx), soát chính tả và kiểm tra thể thức theo Nghị định 30/2020/NĐ-CP.
 
 - **Chuẩn hóa**: khổ giấy, lề, phông Times New Roman, đoạn văn, dấu câu; đổi phông cũ (TCVN3, VNI) sang Unicode.
-- **Thể thức**: tự sửa cỡ chữ, kiểu chữ, đường kẻ ở những thành phần nhận ra được; liệt kê chỗ còn phải sửa tay.
+- **Thể thức**: tự sửa cỡ chữ, đường kẻ ở những thành phần nhận ra được (đậm, nghiêng giữ nguyên trừ khi bật); liệt kê chỗ còn phải sửa tay.
 - **Soát chính tả** chạy ngay trên máy. Soát thêm bằng AI (Google Gemini, khóa của người dùng) là tùy chọn.
 - Lưu thành file mới, không sửa file gốc.
 
